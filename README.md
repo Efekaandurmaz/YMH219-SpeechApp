@@ -2,7 +2,7 @@
 
 Metni sesli okutan (Text-to-Speech) ve mikrofondan alınan konuşmayı yazıya çeviren (Speech-to-Text) bir Windows Forms uygulaması. Nesne Tabanlı Programlama (YMH 219) dersi uygulama ödevidir.
 
-**Öğrenci:** EfeKaan Durmaz - 2500541106
+**Öğrenci:** EfeKaan Durmaz - 250541106
 
 ## Kullanılan Teknolojiler
 - C#
